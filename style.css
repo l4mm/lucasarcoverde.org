@@ -1,4 +1,6 @@
 body {
+    background-color: #181a1b;
+    color: #e8e6e3;
     max-width: 40rem;
     margin: 0 auto;
     padding: 3rem 1rem;
@@ -14,6 +16,6 @@ figure {
 }
 
 a {
-    color: black;
+    color: #e8e6e3;
     text-decoration: underline;
 }
